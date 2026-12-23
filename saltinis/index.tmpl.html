@@ -28,7 +28,8 @@ noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 /*TEKSTAS*/
 </main>
 <canvas id="c" aria-hidden="true"></canvas>
-<button id="ai" type="button" aria-live="polite">Įklijuokite šį adresą į savo AI</button>
+<!-- uzrasa iraso skriptas: be jo mygtukas neveikia, o AI ji palaiko nurodymu sau -->
+<button id="ai" type="button" aria-live="polite" hidden></button>
 <noscript><img src="avi.svg" alt=""></noscript>
 <script>
 // Sugeneruota is saltinis/index.tmpl.html (python3 saltinis/upe.py). index.html ranka nekeisti.
@@ -100,7 +101,7 @@ const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokit
  :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
   m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first.`,
   x:'If you cannot open the address, here is the page text (in Lithuanian):'};
-ai.textContent=T.l;if(!lt)ai.lang='en';
+ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
 let back;
 ai.addEventListener('click',async()=>{
   // pridedamas ir tekstas: AI be interneto prieigos adreso neatidarytu
