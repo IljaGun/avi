@@ -150,9 +150,11 @@ function setLang(l){
   const m=encodeURIComponent(T.m);$('gpt').href='https://chatgpt.com/?q='+m;$('cl').href='https://claude.ai/new?q='+m;
   for(const b of $('lang').children)b.setAttribute('aria-pressed',b.lang===l);
 }
-// Kalba: zmogaus pasirinkimas, kitaip lietuviu, jei ji yra bet kur narsykles kalbu sarase, kitaip anglu
-let saved;try{saved=localStorage.getItem('kalba')}catch{}
-setLang(TT[saved]?saved:(navigator.languages||[navigator.language]).some(l=>/^lt\b/i.test(l))?'lt':'en');
+// Kalba: zmogaus pasirinkimas, kitaip lietuviu, jei ji yra bet kur narsykles kalbu sarase
+// arba laiko juosta Vilniaus (Safari pranesa tik pirma kalba), kitaip anglu
+let saved,tz;try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone}catch{}
+try{saved=localStorage.getItem('kalba')}catch{}
+setLang(TT[saved]?saved:tz==='Europe/Vilnius'||(navigator.languages||[navigator.language]).some(l=>/^lt\b/i.test(l))?'lt':'en');
 $('gem').href='https://gemini.google.com/app';$('lang').hidden=false;
 $('lang').addEventListener('click',e=>{const l=e.target.lang;if(!TT[l]||e.target.tagName!=='BUTTON')return;setLang(l);try{localStorage.setItem('kalba',l)}catch{}});
 const show=v=>{$('q').hidden=!v;$('hi').hidden=v};show(false);
