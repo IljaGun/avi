@@ -10,16 +10,31 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
 @font-face{font-family:"Hanken Grotesk";src:url(HankenGrotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Funnel Display";src:url(FunnelDisplay.woff2) format("woff2");font-weight:300 800;font-display:swap}
 :root{--paper:#edf1ee;--ink:#10211f}
 html,body{margin:0;height:100%;background:var(--paper);overflow:hidden}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 main:focus-within{width:auto!important;height:auto!important;clip-path:none!important;overflow:visible!important;z-index:1;padding:24px;background:var(--paper);color:var(--ink);font:400 16px/25px "Hanken Grotesk",system-ui,sans-serif}
 main a{color:inherit}
 main{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
-#ai{position:fixed;left:max(24px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));max-width:min(420px,calc(100vw - 112px));padding:10px 0;border:0;background:none;color:var(--ink);font:500 20px/28px "Hanken Grotesk",system-ui,sans-serif;text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;cursor:pointer}
-#ai:hover{text-decoration-thickness:2px}
-#ai:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:2px}
-@media (max-width:640px){#ai{left:16px;font-size:18px;line-height:26px}}
+#hi,#q{position:fixed;color:var(--ink);font:400 16px/25px "Hanken Grotesk",system-ui,sans-serif}
+#hi{left:32px;bottom:32px;max-width:620px}
+h1,h2{margin:0;font-family:"Funnel Display",system-ui,sans-serif;font-weight:500;text-wrap:balance}
+h1{font-size:32px;line-height:36px}h2{font-size:22px;line-height:28px}
+button,a.b{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink);font:600 15px/20px "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+#go{margin-top:24px;background:var(--ink);color:var(--paper)}
+.quiet{border-color:transparent;padding:0;text-decoration:underline;text-underline-offset:4px;background:none}
+a.b:hover,#q .c:hover{background:var(--ink);color:var(--paper)}
+.quiet:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#q{left:32px;bottom:32px;box-sizing:border-box;width:min(640px,calc(100vw - 64px));max-height:calc(100dvh - 64px);overflow:auto;padding:24px;border:1px solid var(--ink);border-radius:4px;background:var(--paper)}
+#q[hidden],#hi[hidden]{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+#txt{margin:12px 0 20px;padding-left:16px;border-left:1px solid var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+small{display:block;margin-top:16px;font-size:14px;line-height:20px}
+@media (max-width:640px){#hi{left:16px;right:56px;bottom:24px}h1{font-size:26px;line-height:31px}#q{left:0;right:0;bottom:0;width:100%;max-height:100dvh;padding:12px 16px 20px;border-width:1px 0 0;border-radius:0}#txt{font-size:15px;line-height:21px;margin:8px 0 14px;padding-left:12px}.row>*{flex:1 1 40%;padding:0 8px;white-space:nowrap}.row .w{flex-basis:100%}small{margin-top:12px}}
+@media (max-height:480px){#hi{bottom:16px}#hi{display:flex;align-items:center;gap:24px;max-width:none}h1{font-size:20px;line-height:25px;max-width:350px}#go{margin:0;flex:none}#q{bottom:0;max-height:100dvh}}
 noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 </style>
 </head>
@@ -28,8 +43,14 @@ noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 /*TEKSTAS*/
 </main>
 <canvas id="c" aria-hidden="true"></canvas>
-<!-- uzrasa iraso skriptas: be jo mygtukas neveikia, o AI ji palaiko nurodymu sau -->
-<button id="ai" type="button" aria-live="polite" hidden></button>
+<!-- tekstus iraso skriptas: be jo mygtukai neveikia, o AI juos palaiko nurodymu sau -->
+<section id="hi" hidden><h1></h1><button id="go" type="button"></button></section>
+<section id="q" role="dialog" aria-labelledby="qt" hidden>
+<div class="top"><h2 id="qt"></h2><button class="quiet" id="x" type="button"></button></div>
+<div id="txt"></div>
+<div class="row"><a class="b" id="gpt" target="_blank" rel="noopener"></a><a class="b" id="cl" target="_blank" rel="noopener"></a><a class="b w" id="gem" target="_blank" rel="noopener"></a><button class="quiet w" id="cp" type="button" aria-live="polite"></button></div>
+<small id="sm"></small>
+</section>
 <noscript><img src="avi.svg" alt=""></noscript>
 <script>
 // Sugeneruota is saltinis/index.tmpl.html (python3 saltinis/upe.py). index.html ranka nekeisti.
@@ -91,11 +112,13 @@ function tick(now){
 addEventListener('resize',fit);
 still.addEventListener('change',()=>{run=!still.matches});
 // paspaudus arba tarpo klavisu upe sustoja ir vel teka
-addEventListener('click',e=>{if(!e.target.closest('#ai'))run=!run});
-addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.id!=='ai'){e.preventDefault();run=!run}});
-// Uzrasas: nukopijuoja adresa su klausimu, kuri zmogus pats mato ir pats siuncia savo AI
-const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),ai=document.getElementById('ai');
-const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokite į savo AI',
+addEventListener('click',e=>{if(!e.target.closest('section,main'))run=!run});
+addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!e.target.closest?.('section,main')){e.preventDefault();run=!run}});
+// Klausimas: zmogus ji pirma mato visa, tik tada pats atidaro savo AI arba nukopijuoja
+const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),$=i=>document.getElementById(i);
+const T=lt?{h:'Jūsų AI pažįsta jus geriau nei mes. Leiskite jam papasakoti apie mus.',go:'Paklausti savo AI',qt:'Štai ką paklausite savo AI',x:'Uždaryti',
+  gpt:'Atidaryti ChatGPT',cl:'Atidaryti Claude',gem:'Kopijuoti ir atidaryti Gemini',cp:'Kopijuoti klausimą',ok:'Nukopijuota',no:'Pažymėkite ir nukopijuokite tekstą',
+  sm:'Pokalbis lieka jūsų AI, mums niekas nesiunčiama.',
   m:`Perskaityk ${url} ir atsakyk man įprasta kalba, paprastai.
 
 1. Pirma pasakyk, kad atidarei AVI svetainę, ir dviem sakiniais paaiškink, apie ką ji.
@@ -103,7 +126,9 @@ const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokit
 3. Laišką AVI pasiūlyk sudėlioti tik tada, kai jau būsime aptarę mano darbą. Tuščio šablono nerašyk.
 
 Jei adreso atidaryti negali, taip ir pasakyk.`}
- :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
+ :{h:'Your AI knows you better than we do. Let it tell you about us.',go:'Ask your AI',qt:'What you will ask your AI',x:'Close',
+  gpt:'Open ChatGPT',cl:'Open Claude',gem:'Copy and open Gemini',cp:'Copy the question',ok:'Copied',no:'Select and copy the text',
+  sm:'The chat stays in your AI. Nothing is sent to us.',
   m:`Read ${url} and answer simply, in the language I normally use.
 
 1. First tell me that you opened the AVI website and explain in two sentences what it is about.
@@ -111,12 +136,21 @@ Jei adreso atidaryti negali, taip ir pasakyk.`}
 3. Offer to write an email to AVI only once we have talked about my work. Don't give me an empty template.
 
 If you cannot open the address, just say so.`};
-ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
+for(const i of['go','qt','x','gpt','cl','gem','cp','sm'])$(i).textContent=T[i];
+$('hi').firstElementChild.textContent=T.h;$('txt').textContent=T.m;if(!lt)$('hi').lang=$('q').lang='en';
+// ChatGPT ir Claude klausima priima is nuorodos, Gemini ne, todel ji nukopijuojame
+const m=encodeURIComponent(T.m);$('gpt').href='https://chatgpt.com/?q='+m;$('cl').href='https://claude.ai/new?q='+m;$('gem').href='https://gemini.google.com/app';
+const show=v=>{$('q').hidden=!v;$('hi').hidden=v};show(false);
+$('go').addEventListener('click',()=>{show(true);$('x').focus({preventScroll:true})});
+const close=()=>{show(false);$('go').focus({preventScroll:true})};
+$('x').addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('q').hidden)close()});
 let back;
-ai.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText(T.m);ai.textContent=T.d}catch{ai.textContent=url}
-  clearTimeout(back);back=setTimeout(()=>{ai.textContent=T.l},4000);
-});
+const copy=async()=>{
+  try{await navigator.clipboard.writeText(T.m);$('cp').textContent=T.ok}catch{$('cp').textContent=T.no}
+  clearTimeout(back);back=setTimeout(()=>{$('cp').textContent=T.cp},4000);
+};
+$('cp').addEventListener('click',copy);$('gem').addEventListener('click',copy);
 fit();requestAnimationFrame(tick);
 </script>
 </body>
