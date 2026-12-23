@@ -55,6 +55,34 @@ Tada užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ra
 
 Jei reikia vieno sakinio: **AVI pirma išgirsta, tik tada kuria.**
 
+## Kas atsako už AVI
+
+Už AVI asmeniškai atsako Ilja Gun. AVI dar neturi atskiros įmonės: su klientu kalbasi, darbą planuoja ir už rezultatą atsako tas pats žmogus.
+
+Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sandėliais, muitine ir pardavimais. Vadovavau komandoms ir savo įmonei, todėl žinau, kaip darbas atrodo iš vidaus ir kur dingsta laikas bei pinigai. Tas pats būdas tinka ir kitur: pirma suprasti procesą, tada kurti.
+
+- **2025 – dabar.** Savarankiškai kuriu AI įrankius logistikai. Vienas jų skaičiuoja terminalo tarifus pagal tikrą darbo eigą: etapus, techniką, žmones ir sandėliavimą.
+- **2023–2026.** AB Vidaus vandens kelių direkcija, pardavimų vadovas. Su komanda nuo nulio sukūrėme krovinių logistikos vidaus vandenimis paslaugą su terminalais Kaune ir Jurbarke. Vadovavau 10 žmonių.
+- **2016–2022.** UAB „Hellmann Worldwide Logistics“, skyriaus vadovas.
+- **2004–2013.** UAB „Globetransa“, direktorius ir vienas iš savininkų: 15 vilkikų, 20 žmonių.
+- **Išsilavinimas.** Transporto inžinerijos magistras, jūrų uostų valdymas, Klaipėdos universitetas.
+
+Nesu programuotojas. Aš išsiaiškinu procesą, nustatau taisykles ir tikrinu rezultatą, o programuoju su AI įrankiais.
+
+Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/ilja-gun-linked/).
+
+## Kaip saugau jūsų duomenis
+
+1. Pirmam pokalbiui jautrių duomenų nereikia. Užtenka papasakoti, kaip dirbate.
+2. Prieš pamatydamas jūsų duomenis pasirašau konfidencialumo susitarimą.
+3. Prieš pradėdami raštu sutariame, kokius duomenis matau, kur jie laikomi ir kokie AI bei kiti tiekėjai juos apdoroja.
+4. Duomenų neparduodu ir be jūsų sutikimo niekam neperduodu.
+5. Baigę darbą duomenis grąžinu arba ištrinu ir tai patvirtinu raštu.
+6. Jei jūsų duomenims kas nors nutiktų, pranešu nedelsdamas.
+7. Jūsų laišką naudoju tik jums atsakyti. Rinkodaros laiškų nesiunčiu. Jei dirbti nepradedame, laišką ištrinu per 6 mėnesius arba anksčiau, jei paprašote.
+
+Šioje svetainėje nėra formų ir ji nenaudoja slapukų.
+
 ## Kaip parašyti mums
 
 Užtenka trumpo laiško, techninio aprašymo nereikia. Jei apie savo darbą ką tik kalbėjotės su AI, paprašykite jo sudėlioti laiško juodraštį iš to, ką jau aptarėte:
@@ -73,3 +101,4 @@ Ilja Gun
 
 - Telefonas: [+370 679 88834](tel:+37067988834)
 - El. paštas: [ilja.gun@gmail.com](mailto:ilja.gun@gmail.com)
+- LinkedIn: [linkedin.com/in/ilja-gun-linked](https://www.linkedin.com/in/ilja-gun-linked/)
