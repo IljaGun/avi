@@ -1,12 +1,13 @@
 """AVI teksto upe. Raides lankstomos pagal logotipo linija (vidurio linija ir 8u storis is logo v2).
-pip install uharfbuzz fonttools brotli; python3 saltinis/upe.py -> ../index.html"""
+pip install uharfbuzz fonttools brotli markdown; python3 saltinis/upe.py -> ../index.html"""
 import io, json, pathlib, random
+import markdown
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 H=pathlib.Path(__file__).resolve().parent; 
-f=instantiateVariableFont(TTFont(H/"HankenGrotesk.woff2"),{"wght":800})
+f=instantiateVariableFont(TTFont(H.parent/"HankenGrotesk.woff2"),{"wght":800})
 gs,cm,hm,UPM=f.getGlyphSet(),f.getBestCmap(),f["hmtx"],f["head"].unitsPerEm
 CAP=f["OS/2"].sCapHeight; FILL=.9           # didziosios uzpildo 90 % eilutes
 f.flavor=None; _b=io.BytesIO(); f.save(_b); HB=hb.Font(hb.Face(_b.getvalue()))
@@ -81,5 +82,7 @@ while width(s,FS)<LEN-2: s+=next(src)
 put(s,0,PITCH,FS,LEN)
 J=lambda v:json.dumps(v,separators=(",",":"),ensure_ascii=False)
 F={ch:[[round(v) for px,py in c for v in(px,py-CAP/2)] for c in poly(ch)] for ch in sorted({g[0] for g in G})}
-html=(H/"index.tmpl.html").read_text().replace("/*F*/",J(F)).replace("/*G*/",J(G)).replace("/*LEN*/",f"{LEN:.3f}")
+TXT=(H/"tekstas.md").read_text()          # ta pati teksta gauna puslapis ir llms.txt
+html=(H/"index.tmpl.html").read_text().replace("/*TEKSTAS*/",markdown.markdown(TXT)).replace("/*F*/",J(F)).replace("/*G*/",J(G)).replace("/*LEN*/",f"{LEN:.3f}")
 (H.parent/"index.html").write_text(html); print(LEN,len(G),len(html))
+(H.parent/"llms.txt").write_text(TXT)

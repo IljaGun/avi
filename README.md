@@ -4,7 +4,8 @@ Vieno puslapio svetainė: tekstinė upė, kuri nuteka AVI logotipo forma. Viena 
 
 - `index.html` – pats puslapis, sugeneruotas. Ranka nekeisti.
 - `saltinis/index.tmpl.html` – išvaizda, vaga ir judesys.
-- `saltinis/upe.py` – žodžiai ir raidės. Perkurti: `pip install uharfbuzz fonttools brotli`, tada `python3 saltinis/upe.py`.
+- `saltinis/upe.py` – žodžiai ir raidės. Perkurti: `pip install uharfbuzz fonttools brotli markdown`, tada `python3 saltinis/upe.py`.
+- `saltinis/tekstas.md` – tekstas, kurį skaito AI ir ekrano skaitytuvai; iš jo gaunami puslapio tekstas ir `llms.txt`.
 - `avi.svg`, `favicon.svg` – ženklas iš AVI dizaino sistemos.
 
 Paspaudus puslapį arba tarpo klavišą upė sustoja. Jei įrenginyje išjungtas judesys, upė stovi.
