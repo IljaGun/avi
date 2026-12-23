@@ -28,6 +28,10 @@ a.b:hover,#q .c:hover{background:var(--ink);color:var(--paper)}
 .quiet:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 #q{left:32px;bottom:32px;box-sizing:border-box;width:min(640px,calc(100vw - 64px));max-height:calc(100dvh - 64px);overflow:auto;padding:24px;border:1px solid var(--ink);border-radius:4px;background:var(--paper)}
+#lang{position:fixed;top:max(12px,env(safe-area-inset-top));right:20px;display:flex}
+#lang button{min-width:44px;padding:0;border:0;background:none;font-weight:400}
+#lang [aria-pressed=true]{font-weight:600;text-decoration:underline;text-underline-offset:5px}
+#lang button:hover{text-decoration:underline;text-underline-offset:5px}
 #q[hidden],#hi[hidden]{display:none}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}
 #txt{margin:12px 0 20px;padding-left:16px;border-left:1px solid var(--ink);white-space:pre-line;overflow-wrap:anywhere}
@@ -44,6 +48,7 @@ noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 </main>
 <canvas id="c" aria-hidden="true"></canvas>
 <!-- tekstus iraso skriptas: be jo mygtukai neveikia, o AI juos palaiko nurodymu sau -->
+<section id="lang" hidden><button type="button" lang="lt" aria-label="Lietuviškai">LT</button><button type="button" lang="en" aria-label="English">EN</button></section>
 <section id="hi" hidden><h1></h1><button id="go" type="button"></button></section>
 <section id="q" role="dialog" aria-labelledby="qt" hidden>
 <div class="top"><h2 id="qt"></h2><button class="quiet" id="x" type="button"></button></div>
@@ -115,8 +120,8 @@ still.addEventListener('change',()=>{run=!still.matches});
 addEventListener('click',e=>{if(!e.target.closest('section,main'))run=!run});
 addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!e.target.closest?.('section,main')){e.preventDefault();run=!run}});
 // Klausimas: zmogus ji pirma mato visa, tik tada pats atidaro savo AI arba nukopijuoja
-const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),$=i=>document.getElementById(i);
-const T=lt?{h:'Jūsų AI pažįsta jus geriau nei mes. Leiskite jam papasakoti apie mus.',go:'Paklausti savo AI',qt:'Štai ką paklausite savo AI',x:'Uždaryti',
+const url=location.origin+'/',$=i=>document.getElementById(i);
+const TT={lt:{h:'Jūsų AI pažįsta jus geriau nei mes. Leiskite jam papasakoti apie mus.',go:'Paklausti savo AI',qt:'Štai ką paklausite savo AI',x:'Uždaryti',
   gpt:'Atidaryti ChatGPT',cl:'Atidaryti Claude',gem:'Kopijuoti ir atidaryti Gemini',cp:'Kopijuoti klausimą',ok:'Nukopijuota',no:'Pažymėkite ir nukopijuokite tekstą',
   sm:'Pokalbis lieka jūsų AI, mums niekas nesiunčiama.',
   m:`Perskaityk ${url} ir atsakyk man įprasta kalba, paprastai.
@@ -125,8 +130,8 @@ const T=lt?{h:'Jūsų AI pažįsta jus geriau nei mes. Leiskite jam papasakoti a
 2. Jei iš atminties ar ankstesnių pokalbių žinai mano darbą, parodyk vieną ar dvi vietas jame, kur AVI galėtų praversti. Jei nežinai, taip ir pasakyk ir užduok vieną klausimą apie mano darbą.
 3. Laišką AVI pasiūlyk sudėlioti tik tada, kai jau būsime aptarę mano darbą. Tuščio šablono nerašyk.
 
-Jei adreso atidaryti negali, taip ir pasakyk.`}
- :{h:'Your AI knows you better than we do. Let it tell you about us.',go:'Ask your AI',qt:'What you will ask your AI',x:'Close',
+Jei adreso atidaryti negali, taip ir pasakyk.`},
+ en:{h:'Your AI knows you better than we do. Let it tell you about us.',go:'Ask your AI',qt:'What you will ask your AI',x:'Close',
   gpt:'Open ChatGPT',cl:'Open Claude',gem:'Copy and open Gemini',cp:'Copy the question',ok:'Copied',no:'Select and copy the text',
   sm:'The chat stays in your AI. Nothing is sent to us.',
   m:`Read ${url} and answer simply, in the language I normally use.
@@ -135,17 +140,26 @@ Jei adreso atidaryti negali, taip ir pasakyk.`}
 2. If you know my work from memory or past conversations, show me one or two places in it where AVI could help. If you don't, say so and ask me one question about my work.
 3. Offer to write an email to AVI only once we have talked about my work. Don't give me an empty template.
 
-If you cannot open the address, just say so.`};
-for(const i of['go','qt','x','gpt','cl','gem','cp','sm'])$(i).textContent=T[i];
-$('hi').firstElementChild.textContent=T.h;$('txt').textContent=T.m;if(!lt)$('hi').lang=$('q').lang='en';
+If you cannot open the address, just say so.`}};
+let T,back;
 // ChatGPT ir Claude klausima priima is nuorodos, Gemini ne, todel ji nukopijuojame
-const m=encodeURIComponent(T.m);$('gpt').href='https://chatgpt.com/?q='+m;$('cl').href='https://claude.ai/new?q='+m;$('gem').href='https://gemini.google.com/app';
+function setLang(l){
+  T=TT[l];clearTimeout(back);
+  for(const i of['go','qt','x','gpt','cl','gem','cp','sm'])$(i).textContent=T[i];
+  $('hi').firstElementChild.textContent=T.h;$('txt').textContent=T.m;$('hi').lang=$('q').lang=l;
+  const m=encodeURIComponent(T.m);$('gpt').href='https://chatgpt.com/?q='+m;$('cl').href='https://claude.ai/new?q='+m;
+  for(const b of $('lang').children)b.setAttribute('aria-pressed',b.lang===l);
+}
+// Kalba: zmogaus pasirinkimas, kitaip lietuviu, jei ji yra bet kur narsykles kalbu sarase, kitaip anglu
+let saved;try{saved=localStorage.getItem('kalba')}catch{}
+setLang(TT[saved]?saved:(navigator.languages||[navigator.language]).some(l=>/^lt\b/i.test(l))?'lt':'en');
+$('gem').href='https://gemini.google.com/app';$('lang').hidden=false;
+$('lang').addEventListener('click',e=>{const l=e.target.lang;if(!TT[l]||e.target.tagName!=='BUTTON')return;setLang(l);try{localStorage.setItem('kalba',l)}catch{}});
 const show=v=>{$('q').hidden=!v;$('hi').hidden=v};show(false);
 $('go').addEventListener('click',()=>{show(true);$('x').focus({preventScroll:true})});
 const close=()=>{show(false);$('go').focus({preventScroll:true})};
 $('x').addEventListener('click',close);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('q').hidden)close()});
-let back;
 const copy=async()=>{
   try{await navigator.clipboard.writeText(T.m);$('cp').textContent=T.ok}catch{$('cp').textContent=T.no}
   clearTimeout(back);back=setTimeout(()=>{$('cp').textContent=T.cp},4000);
