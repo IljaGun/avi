@@ -96,16 +96,13 @@ addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.id!=='ai
 // Uzrasas: nukopijuoja adresa su klausimu, kuri zmogus pats mato ir pats siuncia savo AI
 const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),ai=document.getElementById('ai');
 const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokite į savo AI',
-  m:`Perskaityk ${url} ir man įprasta kalba, paprastai paaiškink, kuo AVI galėtų būti naudinga būtent man. Remkis tuo, ką apie mane jau žinai ir kuo domėjausi. Jei apie mano darbą nieko nežinai, pirma paklausk manęs vieno klausimo.`,
-  x:'Jei adreso atidaryti negali, štai puslapio tekstas:'}
+  m:`Perskaityk ${url} ir man įprasta kalba, paprastai paaiškink, kuo AVI galėtų būti naudinga būtent man. Remkis tuo, ką apie mane jau žinai ir kuo domėjausi. Jei apie mano darbą nieko nežinai, pirma paklausk manęs vieno klausimo. Jei adreso atidaryti negali, taip ir pasakyk.`}
  :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
-  m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first.`,
-  x:'If you cannot open the address, here is the page text (in Lithuanian):'};
+  m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first. If you cannot open the address, just say so.`};
 ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
 let back;
 ai.addEventListener('click',async()=>{
-  // pridedamas ir tekstas: AI be interneto prieigos adreso neatidarytu
-  try{await navigator.clipboard.writeText(T.m+'\n\n'+T.x+'\n\n'+document.querySelector('main').innerText.trim());ai.textContent=T.d}catch{ai.textContent=url}
+  try{await navigator.clipboard.writeText(T.m);ai.textContent=T.d}catch{ai.textContent=url}
   clearTimeout(back);back=setTimeout(()=>{ai.textContent=T.l},4000);
 });
 fit();requestAnimationFrame(tick);
