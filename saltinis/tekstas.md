@@ -55,6 +55,13 @@ Gera pradžia yra tai, kuo žmogus jau domėjosi ar ką bandė: iš to matyti, k
 
 Jei reikia vieno sakinio: **AVI pirma išgirsta, tik tada kuria.**
 
+## Kontaktai
+
+Ilja Gun
+
+- Telefonas: [+370 679 88834](tel:+37067988834)
+- El. paštas: [ilja.gun@gmail.com](mailto:ilja.gun@gmail.com)
+
 ## Ko čia dar nėra
 
-Tai bandomoji svetainės versija. Kainų, klientų pavyzdžių ir kontaktų joje dar nepaskelbėme.
+Tai bandomoji svetainės versija. Kainų ir klientų pavyzdžių joje dar nepaskelbėme.
