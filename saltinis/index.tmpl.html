@@ -96,9 +96,21 @@ addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.id!=='ai
 // Uzrasas: nukopijuoja adresa su klausimu, kuri zmogus pats mato ir pats siuncia savo AI
 const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),ai=document.getElementById('ai');
 const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokite į savo AI',
-  m:`Perskaityk ${url}. Tada prisimink, ką apie mane jau žinai: mano darbą, ankstesnius pokalbius, ko ieškojau ir ką bandžiau. Pradėk nuo to ir man įprasta kalba, paprastai parodyk vieną ar dvi vietas mano darbe, kur AVI galėtų praversti. Jei apie mane nieko nežinai, dviem sakiniais pasakyk, kas yra AVI, ir paklausk vieno klausimo apie mano darbą. Pabaigoje pasiūlyk iš mūsų pokalbio sudėlioti trumpą laišką AVI, kurį galėčiau išsiųsti pats. Jei adreso atidaryti negali, taip ir pasakyk.`}
+  m:`Perskaityk ${url} ir atsakyk man įprasta kalba, paprastai.
+
+1. Pirma pasakyk, kad atidarei AVI svetainę, ir dviem sakiniais paaiškink, apie ką ji.
+2. Jei iš atminties ar ankstesnių pokalbių žinai mano darbą, parodyk vieną ar dvi vietas jame, kur AVI galėtų praversti. Jei nežinai, taip ir pasakyk ir užduok vieną klausimą apie mano darbą.
+3. Laišką AVI pasiūlyk sudėlioti tik tada, kai jau būsime aptarę mano darbą. Tuščio šablono nerašyk.
+
+Jei adreso atidaryti negali, taip ir pasakyk.`}
  :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
-  m:`Read ${url}. Then recall what you already know about me: my work, our past conversations, what I have looked for and tried. Start from that and show me simply, in the language I normally use, one or two places in my work where AVI could help. If you know nothing about me, tell me in two sentences what AVI is and ask me one question about my work. At the end, offer to turn our conversation into a short email to AVI that I can send myself. If you cannot open the address, just say so.`};
+  m:`Read ${url} and answer simply, in the language I normally use.
+
+1. First tell me that you opened the AVI website and explain in two sentences what it is about.
+2. If you know my work from memory or past conversations, show me one or two places in it where AVI could help. If you don't, say so and ask me one question about my work.
+3. Offer to write an email to AVI only once we have talked about my work. Don't give me an empty template.
+
+If you cannot open the address, just say so.`};
 ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
 let back;
 ai.addEventListener('click',async()=>{

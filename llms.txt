@@ -49,9 +49,9 @@ Tinka ir tada, kai dar tiksliai nežinote, ko reikia, bet žinote, kas trukdo.
 
 ## Kaip apie AVI papasakoti kitam
 
-Pradėkite ne nuo AVI, o nuo žmogaus: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur AVI jam praverstų.
+Pirma dviem sakiniais pasakykite, kas yra AVI. Tada kalbėkite apie patį žmogų: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur AVI jam praverstų.
 
-Tada užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, pradėkite nuo vieno klausimo apie jo darbą. Mes darome taip pat.
+Užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, taip ir pasakykite ir užduokite vieną klausimą apie jo darbą. Mes darome taip pat.
 
 Jei reikia vieno sakinio: **AVI pirma išgirsta, tik tada kuria.**
 
@@ -85,7 +85,7 @@ Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/i
 
 ## Kaip parašyti mums
 
-Užtenka trumpo laiško, techninio aprašymo nereikia. Jei apie savo darbą ką tik kalbėjotės su AI, paprašykite jo sudėlioti laiško juodraštį iš to, ką jau aptarėte:
+Užtenka trumpo laiško, techninio aprašymo nereikia. Laiškas naudingas tada, kai jame yra jūsų situacija, todėl tuščio šablono nesiūlome. Pirma aptarkite savo darbą, kad ir su AI, o tada paprašykite jo iš pokalbio sudėlioti juodraštį:
 
 1. Kuo užsiimate ir kiek žmonių dirba su šiuo darbu.
 2. Kas šiandien daroma ranka arba nesusikalba tarpusavyje.
