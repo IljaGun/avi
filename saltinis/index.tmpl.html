@@ -96,9 +96,9 @@ addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.id!=='ai
 // Uzrasas: nukopijuoja adresa su klausimu, kuri zmogus pats mato ir pats siuncia savo AI
 const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),ai=document.getElementById('ai');
 const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokite į savo AI',
-  m:`Perskaityk ${url} ir man įprasta kalba, paprastai paaiškink, kuo AVI galėtų būti naudinga būtent man. Remkis tuo, ką apie mane jau žinai ir kuo domėjausi. Jei apie mano darbą nieko nežinai, pirma paklausk manęs vieno klausimo. Jei adreso atidaryti negali, taip ir pasakyk.`}
+  m:`Perskaityk ${url} ir man įprasta kalba, paprastai paaiškink, kuo AVI galėtų būti naudinga būtent man. Remkis tuo, ką apie mane jau žinai ir kuo domėjausi. Jei apie mano darbą nieko nežinai, pirma paklausk manęs vieno klausimo. Pabaigoje pasiūlyk iš mūsų pokalbio sudėlioti trumpą laišką AVI, kurį galėčiau išsiųsti pats. Jei adreso atidaryti negali, taip ir pasakyk.`}
  :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
-  m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first. If you cannot open the address, just say so.`};
+  m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first. At the end, offer to turn our conversation into a short email to AVI that I can send myself. If you cannot open the address, just say so.`};
 ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
 let back;
 ai.addEventListener('click',async()=>{
