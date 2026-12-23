@@ -61,8 +61,8 @@ noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 <li><strong>Jau kūrėte savo sistemą ir ji įstrigo?</strong> Dažniausiai verta grįžti prie pradžios: kaip šis darbas vyksta iš tikrųjų.</li>
 </ul>
 <h2>Kaip apie AVI papasakoti kitam</h2>
-<p>AVI kiekvienam reiškia ką kita. Todėl apie ją geriausia pasakoti klausančiojo kalba, jam įprastais žodžiais ir apie jo paties darbą, be technologijų terminų.</p>
-<p>Gera pradžia yra tai, kuo žmogus jau domėjosi ar ką bandė: iš to matyti, kas jam rūpi. Tada užtenka vieno pavyzdžio: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Jei apie žmogaus darbą nieko nežinote, pradėkite nuo vieno klausimo. Mes darome taip pat.</p>
+<p>Pradėkite ne nuo AVI, o nuo žmogaus: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur AVI jam praverstų.</p>
+<p>Tada užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, pradėkite nuo vieno klausimo apie jo darbą. Mes darome taip pat.</p>
 <p>Jei reikia vieno sakinio: <strong>AVI pirma išgirsta, tik tada kuria.</strong></p>
 <h2>Kaip parašyti mums</h2>
 <p>Užtenka trumpo laiško, techninio aprašymo nereikia. Jei apie savo darbą ką tik kalbėjotės su AI, paprašykite jo sudėlioti laiško juodraštį iš to, ką jau aptarėte:</p>
@@ -80,8 +80,6 @@ noscript img{position:fixed;inset:0;margin:auto;width:min(70vw,720px)}
 <li>Telefonas: <a href="tel:+37067988834">+370 679 88834</a></li>
 <li>El. paštas: <a href="mailto:ilja.gun@gmail.com">ilja.gun@gmail.com</a></li>
 </ul>
-<h2>Ko čia dar nėra</h2>
-<p>Tai bandomoji svetainės versija. Kainų ir klientų pavyzdžių joje dar nepaskelbėme.</p>
 </main>
 <canvas id="c" aria-hidden="true"></canvas>
 <!-- uzrasa iraso skriptas: be jo mygtukas neveikia, o AI ji palaiko nurodymu sau -->
@@ -152,9 +150,9 @@ addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&e.target.id!=='ai
 // Uzrasas: nukopijuoja adresa su klausimu, kuri zmogus pats mato ir pats siuncia savo AI
 const url=location.origin+'/',lt=/^lt/i.test(navigator.language||'lt'),ai=document.getElementById('ai');
 const T=lt?{l:'Įklijuokite šį adresą į savo AI',d:'Nukopijuota. Įklijuokite į savo AI',
-  m:`Perskaityk ${url} ir man įprasta kalba, paprastai paaiškink, kuo AVI galėtų būti naudinga būtent man. Remkis tuo, ką apie mane jau žinai ir kuo domėjausi. Jei apie mano darbą nieko nežinai, pirma paklausk manęs vieno klausimo. Pabaigoje pasiūlyk iš mūsų pokalbio sudėlioti trumpą laišką AVI, kurį galėčiau išsiųsti pats. Jei adreso atidaryti negali, taip ir pasakyk.`}
+  m:`Perskaityk ${url}. Tada prisimink, ką apie mane jau žinai: mano darbą, ankstesnius pokalbius, ko ieškojau ir ką bandžiau. Pradėk nuo to ir man įprasta kalba, paprastai parodyk vieną ar dvi vietas mano darbe, kur AVI galėtų praversti. Jei apie mane nieko nežinai, dviem sakiniais pasakyk, kas yra AVI, ir paklausk vieno klausimo apie mano darbą. Pabaigoje pasiūlyk iš mūsų pokalbio sudėlioti trumpą laišką AVI, kurį galėčiau išsiųsti pats. Jei adreso atidaryti negali, taip ir pasakyk.`}
  :{l:'Paste this address into your AI',d:'Copied. Paste it into your AI',
-  m:`Read ${url} and explain simply, in the language I normally use, how AVI could be useful to me in particular. Use what you already know about me and what I have been looking into. If you know nothing about my work, ask me one question first. At the end, offer to turn our conversation into a short email to AVI that I can send myself. If you cannot open the address, just say so.`};
+  m:`Read ${url}. Then recall what you already know about me: my work, our past conversations, what I have looked for and tried. Start from that and show me simply, in the language I normally use, one or two places in my work where AVI could help. If you know nothing about me, tell me in two sentences what AVI is and ask me one question about my work. At the end, offer to turn our conversation into a short email to AVI that I can send myself. If you cannot open the address, just say so.`};
 ai.textContent=T.l;ai.hidden=false;if(!lt)ai.lang='en';
 let back;
 ai.addEventListener('click',async()=>{

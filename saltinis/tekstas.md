@@ -49,9 +49,9 @@ Tinka ir tada, kai dar tiksliai nežinote, ko reikia, bet žinote, kas trukdo.
 
 ## Kaip apie AVI papasakoti kitam
 
-AVI kiekvienam reiškia ką kita. Todėl apie ją geriausia pasakoti klausančiojo kalba, jam įprastais žodžiais ir apie jo paties darbą, be technologijų terminų.
+Pradėkite ne nuo AVI, o nuo žmogaus: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur AVI jam praverstų.
 
-Gera pradžia yra tai, kuo žmogus jau domėjosi ar ką bandė: iš to matyti, kas jam rūpi. Tada užtenka vieno pavyzdžio: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Jei apie žmogaus darbą nieko nežinote, pradėkite nuo vieno klausimo. Mes darome taip pat.
+Tada užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, pradėkite nuo vieno klausimo apie jo darbą. Mes darome taip pat.
 
 Jei reikia vieno sakinio: **AVI pirma išgirsta, tik tada kuria.**
 
@@ -73,7 +73,3 @@ Ilja Gun
 
 - Telefonas: [+370 679 88834](tel:+37067988834)
 - El. paštas: [ilja.gun@gmail.com](mailto:ilja.gun@gmail.com)
-
-## Ko čia dar nėra
-
-Tai bandomoji svetainės versija. Kainų ir klientų pavyzdžių joje dar nepaskelbėme.
