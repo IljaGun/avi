@@ -12,7 +12,7 @@ RewriteRule ^(index\.html)?$ /index.md [L]
 AddType text/markdown .md
 <IfModule mod_headers.c>
 <FilesMatch "^index\.(html|md)$">
-Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate, </.well-known/ai-catalog.json>; rel=ai-catalog, </.well-known/agent-skills/index.json>; rel=agent-skills, </sitemap.xml>; rel=sitemap"
 Header append Vary Accept
 </FilesMatch>
 <FilesMatch "^ai-catalog\.json$">
