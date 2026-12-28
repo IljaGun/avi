@@ -8,6 +8,7 @@ Vieno puslapio svetainė: tekstinė upė, kuri nuteka logotipo bangelės forma. 
 - `saltinis/tekstas.md` – tekstas, kurį skaito AI ir ekrano skaitytuvai; iš jo gaunami puslapio tekstas ir `llms.txt`.
 - `saltinis/skill.md` – instrukcija AI agentams. Iš jos ir teksto `upe.py` sukuria `index.md`, `sitemap.xml` ir `.well-known/` failus, ranka jų nekeisti.
 - `.htaccess` – nukreipimai, `Link` antraštės ir tekstinė versija agentams, kurie prašo `text/markdown`.
+- `pasiulymas.php` – klientų pasiūlymai adresu `askavi.lt/<vardas>`. Kiekvienas atnaujinimas ištrina serverio aplankus, kurių nėra saugykloje, todėl pasiūlymai laikomi kitur, o čia tik parodomi.
 - `avi.svg`, `favicon.svg` – bangelė iš dizaino sistemos. Ragai su užrašu „askávi“ įrašyti tiesiai į šabloną.
 
 Paspaudus puslapį arba tarpo klavišą upė sustoja. Jei įrenginyje išjungtas judesys, upė stovi.

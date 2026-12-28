@@ -5,6 +5,11 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^(dreamy-lightskyblue-alpaca-64\.hostingersite\.com|www\.askavi\.lt)$ [NC]
 RewriteRule ^(.*)$ https://askavi.lt/$1 [R=301,L]
 
+# Klientu pasiulymai: /vardas rodo pasiulymas.php, jei tokio failo ar aplanko nera
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-z0-9-]+)/?$ /pasiulymas.php?p=$1 [L]
+
 # Agentui, kuris praso text/markdown, pradzios puslapis atiduodamas tekstu
 RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteRule ^(index\.html)?$ /index.md [L]
