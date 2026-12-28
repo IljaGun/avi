@@ -34,6 +34,13 @@ Pirmas pokalbis yra apie jus, ne apie technologijas. Mums rūpi trys dalykai:
 
 Iš atsakymų paaiškėja, ką verta kurti ir ko nereikia.
 
+## Ką pažadame klientui
+
+1. Pradedame nuo vieno proceso, ne nuo didelės sistemos.
+2. Kainą ir darbo apimtį sutariame raštu prieš pradėdami.
+3. Po pirmo etapo galite sustoti be tolesnių įsipareigojimų.
+4. Sukurta sistema ir jūsų duomenys lieka jums.
+
 ## Kam askávi tinka
 
 Tinka, jei jūsų darbas nelabai telpa į standartinę programą ir norite, kad kas nors pirma jį suprastų.
