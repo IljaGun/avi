@@ -1,1 +1,6 @@
 AddDefaultCharset UTF-8
+
+# Vienas adresas: senas laikinas ir www nukreipiami i askavi.lt
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(dreamy-lightskyblue-alpaca-64\.hostingersite\.com|www\.askavi\.lt)$ [NC]
+RewriteRule ^(.*)$ https://askavi.lt/$1 [R=301,L]
