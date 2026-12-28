@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Kaip paaiškinti žmogui, kas yra askavi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askavi (askavi.lt) does, whether it fits their work, or how to contact it.",
       "url": "/.well-known/agent-skills/askavi-pristatymas/SKILL.md",
-      "digest": "sha256:396a72398073054133ef2a301149e55a0fd6f39b7e55d3fb0ddaf3c1f0ecead5"
+      "digest": "sha256:818f3d0c9e5fa0dbf60f72e4f0edd263e9ef0ea626581032d08aab75e7da06a8"
     }
   ]
 }

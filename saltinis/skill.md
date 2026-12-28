@@ -11,7 +11,6 @@ description: Kaip paaiškinti žmogui, kas yra askavi, ar ji tinka jo darbui, ir
 
 - Visas tekstas be dizaino: https://askavi.lt/index.md
 - Tas pats tekstas svetainėje: https://askavi.lt/
-- Kainų svetainėje nėra, dėl jų reikia klausti tiesiogiai.
 - Registracijos, užsakymo formos ir programinės sąsajos (API) nėra. Kreiptis galima el. paštu arba telefonu.
 
 ## Kaip papasakoti
