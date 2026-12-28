@@ -1,8 +1,8 @@
-# askavi
+# askavi: AI ir verslo sistemos, sukurtos pagal jūsų darbą
 
 Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą.
 
-## Kokią problemą sprendžiame
+## Kokią problemą sprendžiame: išbarstyti duomenys ir programos
 
 Įmonės dažniausiai turi ne per mažai programų, o per daug. Duomenys guli skirtingose vietose: apskaitos programoje, el. pašte, lentelėse, žmonių galvose. Kas nors kasdien juos perrašo ranka ir pats sujungia tai, ko nesujungia programos.
 
@@ -10,7 +10,7 @@ Tada ateina pardavėjas ir parodo dar vieną programą. Ji sukurta vidutinei įm
 
 Tikroji priežastis paprastesnė: niekas iki galo neišklausė, kaip šis darbas iš tikrųjų vyksta.
 
-## Ką darome kitaip
+## Ką darome kitaip: sistema pagal jūsų darbą
 
 **Girdėti moka daugelis. Mes parduodame gebėjimą išgirsti.**
 
@@ -60,6 +60,8 @@ Jei reikia vieno sakinio: **Askavi pirma išgirsta, tik tada kuria.**
 Už askavi asmeniškai atsako Ilja Gun. Askavi dar neturi atskiros įmonės: su klientu kalbasi, darbą planuoja ir už rezultatą atsako tas pats žmogus.
 
 Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sandėliais, muitine ir pardavimais. Vadovavau komandoms ir savo įmonei, todėl žinau, kaip darbas atrodo iš vidaus ir kur dingsta laikas bei pinigai. Tas pats būdas tinka ir kitur: pirma suprasti procesą, tada kurti.
+
+### Patirtis ir išsilavinimas
 
 - **2025 – dabar.** Savarankiškai kuriu AI įrankius logistikai. Vienas jų skaičiuoja terminalo tarifus pagal tikrą darbo eigą: etapus, techniką, žmones ir sandėliavimą.
 - **2023–2026.** AB Vidaus vandens kelių direkcija, pardavimų vadovas. Su komanda nuo nulio sukūrėme krovinių logistikos vidaus vandenimis paslaugą su terminalais Kaune ir Jurbarke. Vadovavau 10 žmonių.
