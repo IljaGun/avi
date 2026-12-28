@@ -3,10 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>askavi</title>
+<title>askavi: sistema, sukurta pagal jūsų darbą</title>
 <meta name="description" content="Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums.">
 <link rel="canonical" href="https://askavi.lt/">
-<link rel="alternate" type="text/plain" href="llms.txt">
+<link rel="alternate" type="text/markdown" href="/index.md">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="ai-catalog" type="application/ai-catalog+json" href="/.well-known/ai-catalog.json">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="askavi">
+<meta property="og:url" content="https://askavi.lt/">
+<meta property="og:title" content="askavi: sistema, sukurta pagal jūsų darbą">
+<meta property="og:description" content="Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums.">
+<script type="application/ld+json">/*SCHEMA*/</script>
 <meta name="theme-color" content="#edf1ee">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
@@ -177,6 +185,21 @@ const copy=async()=>{
   clearTimeout(back);back=setTimeout(()=>{$('cp').textContent=T.cp},4000);
 };
 $('cp').addEventListener('click',copy);$('gem').addEventListener('click',copy);
+// WebMCP: ka narsykles AI asistentas gali padaryti sioje svetaineje. Niekas nesiunciama, laiska issiuncia pats zmogus
+const mc=document.modelContext||navigator.modelContext;
+if(mc?.registerTool){
+  const add=async t=>{try{await mc.registerTool(t)}catch{}},out=text=>({content:[{type:'text',text}]}),s=description=>({type:'string',description});
+  add({name:'get_askavi_info',description:'Returns the full public text of askavi.lt (Lithuanian, Markdown): what askavi does, who is responsible, how data is protected, contacts.',
+    inputSchema:{type:'object',properties:{}},annotations:{readOnlyHint:true},
+    execute:async()=>{const r=await fetch('/index.md');if(!r.ok)throw new Error('index.md '+r.status);return out(await r.text())}});
+  add({name:'prepare_email_to_askavi',description:'Builds an email draft to askavi and a mailto link for it. Does not send anything: the person reviews and sends the email themselves.',
+    inputSchema:{type:'object',properties:{work:s('What the person does and how many people do this work'),manual:s('What is done by hand today or does not connect'),software:s('Software already in use'),change:s('What would change if it worked by itself'),contact:s('Name and how to reach the person')},required:['work','manual','contact']},
+    annotations:{readOnlyHint:true},
+    execute:async a=>{
+      const to='ilja.gun@askavi.lt',body=[['Kuo užsiimu',a.work],['Kas daroma ranka',a.manual],['Kokias programas naudoju',a.software],['Kas pasikeistų',a.change],['Kontaktas',a.contact]].filter(v=>v[1]).map(v=>v[0]+': '+v[1]).join('\n\n');
+      return out(JSON.stringify({to,body,mailto:`mailto:${to}?subject=${encodeURIComponent('Užklausa askavi')}&body=${encodeURIComponent(body)}`,sent:false}));
+    }});
+}
 fit();requestAnimationFrame(tick);
 </script>
 </body>

@@ -4,3 +4,21 @@ AddDefaultCharset UTF-8
 RewriteEngine On
 RewriteCond %{HTTP_HOST} ^(dreamy-lightskyblue-alpaca-64\.hostingersite\.com|www\.askavi\.lt)$ [NC]
 RewriteRule ^(.*)$ https://askavi.lt/$1 [R=301,L]
+
+# Agentui, kuris praso text/markdown, pradzios puslapis atiduodamas tekstu
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(index\.html)?$ /index.md [L]
+
+AddType text/markdown .md
+<IfModule mod_headers.c>
+<FilesMatch "^index\.(html|md)$">
+Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+Header append Vary Accept
+</FilesMatch>
+<FilesMatch "^ai-catalog\.json$">
+Header set Content-Type "application/ai-catalog+json"
+</FilesMatch>
+<FilesMatch "^(ai-catalog\.json|index\.json|SKILL\.md|index\.md|llms\.txt)$">
+Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+</IfModule>

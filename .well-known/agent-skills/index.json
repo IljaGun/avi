@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "askavi-pristatymas",
+      "type": "skill-md",
+      "description": "Kaip paaiškinti žmogui, kas yra askavi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askavi (askavi.lt) does, whether it fits their work, or how to contact it.",
+      "url": "/.well-known/agent-skills/askavi-pristatymas/SKILL.md",
+      "digest": "sha256:396a72398073054133ef2a301149e55a0fd6f39b7e55d3fb0ddaf3c1f0ecead5"
+    }
+  ]
+}

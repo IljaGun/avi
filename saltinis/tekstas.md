@@ -93,12 +93,12 @@ Užtenka trumpo laiško, techninio aprašymo nereikia. Laiškas naudingas tada, 
 4. Kas pasikeistų, jei tai veiktų savaime.
 5. Kaip su jumis susisiekti.
 
-Prieš siųsdami perskaitykite ir išbraukite, ko nenorite atskleisti. Slaptažodžių ir savo klientų duomenų nerašykite. Laišką siunčiate jūs patys adresu ilja.gun@gmail.com.
+Prieš siųsdami perskaitykite ir išbraukite, ko nenorite atskleisti. Slaptažodžių ir savo klientų duomenų nerašykite. Laišką siunčiate jūs patys adresu ilja.gun@askavi.lt.
 
 ## Kontaktai
 
 Ilja Gun
 
 - Telefonas: [+370 679 88834](tel:+37067988834)
-- El. paštas: [ilja.gun@gmail.com](mailto:ilja.gun@gmail.com)
+- El. paštas: [ilja.gun@askavi.lt](mailto:ilja.gun@askavi.lt)
 - LinkedIn: [linkedin.com/in/ilja-gun-linked](https://www.linkedin.com/in/ilja-gun-linked/)

@@ -1,6 +1,6 @@
 """AVI teksto upe. Raides lankstomos pagal logotipo linija (vidurio linija ir 8u storis is logo v2).
 pip install uharfbuzz fonttools brotli markdown; python3 saltinis/upe.py -> ../index.html"""
-import io, json, pathlib, random
+import datetime, hashlib, io, json, pathlib, random
 import markdown
 import uharfbuzz as hb
 from fontTools.ttLib import TTFont
@@ -83,6 +83,25 @@ put(s,0,PITCH,FS,LEN)
 J=lambda v:json.dumps(v,separators=(",",":"),ensure_ascii=False)
 F={ch:[[round(v) for px,py in c for v in(px,py-CAP/2)] for c in poly(ch)] for ch in sorted({g[0] for g in G})}
 TXT=(H/"tekstas.md").read_text()          # ta pati teksta gauna puslapis ir llms.txt
-html=(H/"index.tmpl.html").read_text().replace("/*TEKSTAS*/",markdown.markdown(TXT)).replace("/*F*/",J(F)).replace("/*G*/",J(G)).replace("/*LEN*/",f"{LEN:.3f}")
+U="https://askavi.lt/"; MAIL="ilja.gun@askavi.lt"; TEL="+37067988834"
+ABOUT="Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą."
+# Schema.org: tik tai, kas parasyta ir tekste. Imones dar nera, todel nera adreso, imones kodo ir darbo laiko
+SCHEMA=J({"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":U+"#askavi","name":"askavi","alternateName":"askávi","url":U,"logo":U+"favicon.svg","description":ABOUT,"email":MAIL,"telephone":TEL,"address":{"@type":"PostalAddress","addressCountry":"LT"},"founder":{"@id":U+"#ilja-gun"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":MAIL,"telephone":TEL}},
+ {"@type":"Person","@id":U+"#ilja-gun","name":"Ilja Gun","email":MAIL,"telephone":TEL,"sameAs":["https://www.linkedin.com/in/ilja-gun-linked/"],"worksFor":{"@id":U+"#askavi"}},
+ {"@type":"WebSite","@id":U+"#svetaine","url":U,"name":"askavi","inLanguage":"lt","description":ABOUT,"publisher":{"@id":U+"#askavi"}}]})
+html=(H/"index.tmpl.html").read_text().replace("/*TEKSTAS*/",markdown.markdown(TXT)).replace("/*SCHEMA*/",SCHEMA).replace("/*F*/",J(F)).replace("/*G*/",J(G)).replace("/*LEN*/",f"{LEN:.3f}")
 (H.parent/"index.html").write_text(html); print(LEN,len(G),len(html))
 (H.parent/"llms.txt").write_text(TXT)
+R=H.parent; (R/"index.md").write_text(TXT)
+(R/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{U}</loc><lastmod>{datetime.date.today()}</lastmod></url>\n</urlset>\n')
+# Failai AI agentams: igudis (Agent Skills 0.2.0) ir istekliu katalogas (AI Catalog 0.9 / ARD)
+K=R/".well-known"; N="askavi-pristatymas"; (K/"agent-skills"/N).mkdir(parents=True,exist_ok=True)
+SK=(H/"skill.md").read_bytes(); (K/"agent-skills"/N/"SKILL.md").write_bytes(SK)
+D=next(l for l in SK.decode().splitlines() if l.startswith("description: "))[13:]
+P=lambda f,v:f.write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n")
+P(K/"agent-skills"/"index.json",{"$schema":"https://schemas.agentskills.io/discovery/0.2.0/schema.json","skills":[{"name":N,"type":"skill-md","description":D,"url":f"/.well-known/agent-skills/{N}/SKILL.md","digest":"sha256:"+hashlib.sha256(SK).hexdigest()}]})
+E=lambda i,n,t,u,d,q:{"identifier":"urn:air:askavi.lt:"+i,"displayName":n,"type":t,"url":U+u,"description":d,"representativeQueries":q}
+P(K/"ai-catalog.json",{"specVersion":"0.9","host":{"displayName":"askavi","identifier":"https://askavi.lt"},"entries":[
+ E(N+":skill","askavi pristatymas","application/agent-skills+md",f".well-known/agent-skills/{N}/SKILL.md",D,["Ar askavi tinka mano darbui?","Kaip parašyti askavi?"]),
+ E("tekstas","askavi svetainės tekstas","text/markdown","index.md",ABOUT,["Kas yra askavi?","Kas atsako už askavi ir kaip saugomi duomenys?"])]})

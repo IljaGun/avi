@@ -1,2 +1,7 @@
+# Turini galima rodyti paieskoje, naudoti AI atsakymuose ir AI mokymui
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+
+Sitemap: https://askavi.lt/sitemap.xml
+Agentmap: https://askavi.lt/.well-known/ai-catalog.json
