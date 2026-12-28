@@ -84,12 +84,12 @@ J=lambda v:json.dumps(v,separators=(",",":"),ensure_ascii=False)
 F={ch:[[round(v) for px,py in c for v in(px,py-CAP/2)] for c in poly(ch)] for ch in sorted({g[0] for g in G})}
 TXT=(H/"tekstas.md").read_text()          # ta pati teksta gauna puslapis ir llms.txt
 U="https://askavi.lt/"; MAIL="ilja.gun@askavi.lt"; TEL="+37067988834"
-ABOUT="Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą."
+ABOUT="askávi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą."
 # Schema.org: tik tai, kas parasyta ir tekste. Imones dar nera, todel nera adreso, imones kodo ir darbo laiko
 SCHEMA=J({"@context":"https://schema.org","@graph":[
- {"@type":"Organization","@id":U+"#askavi","name":"askavi","alternateName":"askávi","url":U,"logo":U+"favicon.svg","description":ABOUT,"email":MAIL,"telephone":TEL,"address":{"@type":"PostalAddress","addressCountry":"LT"},"founder":{"@id":U+"#ilja-gun"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":MAIL,"telephone":TEL}},
+ {"@type":"Organization","@id":U+"#askavi","name":"askávi","alternateName":"askavi","url":U,"logo":U+"favicon.svg","description":ABOUT,"email":MAIL,"telephone":TEL,"address":{"@type":"PostalAddress","addressCountry":"LT"},"founder":{"@id":U+"#ilja-gun"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":MAIL,"telephone":TEL}},
  {"@type":"Person","@id":U+"#ilja-gun","name":"Ilja Gun","email":MAIL,"telephone":TEL,"sameAs":["https://www.linkedin.com/in/ilja-gun-linked/"],"worksFor":{"@id":U+"#askavi"}},
- {"@type":"WebSite","@id":U+"#svetaine","url":U,"name":"askavi","inLanguage":"lt","description":ABOUT,"publisher":{"@id":U+"#askavi"}}]})
+ {"@type":"WebSite","@id":U+"#svetaine","url":U,"name":"askávi","inLanguage":"lt","description":ABOUT,"publisher":{"@id":U+"#askavi"}}]})
 html=(H/"index.tmpl.html").read_text().replace("/*TEKSTAS*/",markdown.markdown(TXT)).replace("/*SCHEMA*/",SCHEMA).replace("/*F*/",J(F)).replace("/*G*/",J(G)).replace("/*LEN*/",f"{LEN:.3f}")
 (H.parent/"index.html").write_text(html); print(LEN,len(G),len(html))
 (H.parent/"llms.txt").write_text(TXT)
@@ -102,6 +102,6 @@ D=next(l for l in SK.decode().splitlines() if l.startswith("description: "))[13:
 P=lambda f,v:f.write_text(json.dumps(v,ensure_ascii=False,indent=2)+"\n")
 P(K/"agent-skills"/"index.json",{"$schema":"https://schemas.agentskills.io/discovery/0.2.0/schema.json","skills":[{"name":N,"type":"skill-md","description":D,"url":f"/.well-known/agent-skills/{N}/SKILL.md","digest":"sha256:"+hashlib.sha256(SK).hexdigest()}]})
 E=lambda i,n,t,u,d,q:{"identifier":"urn:air:askavi.lt:"+i,"displayName":n,"type":t,"url":U+u,"description":d,"representativeQueries":q}
-P(K/"ai-catalog.json",{"specVersion":"0.9","host":{"displayName":"askavi","identifier":"https://askavi.lt"},"entries":[
- E(N+":skill","askavi pristatymas","application/agent-skills+md",f".well-known/agent-skills/{N}/SKILL.md",D,["Ar askavi tinka mano darbui?","Kaip parašyti askavi?"]),
- E("tekstas","askavi svetainės tekstas","text/markdown","index.md",ABOUT,["Kas yra askavi?","Kas atsako už askavi ir kaip saugomi duomenys?"])]})
+P(K/"ai-catalog.json",{"specVersion":"0.9","host":{"displayName":"askávi","identifier":"https://askavi.lt"},"entries":[
+ E(N+":skill","askávi pristatymas","application/agent-skills+md",f".well-known/agent-skills/{N}/SKILL.md",D,["Ar askávi tinka mano darbui?","Kaip parašyti askávi?"]),
+ E("tekstas","askávi svetainės tekstas","text/markdown","index.md",ABOUT,["Kas yra askávi?","Kas atsako už askávi ir kaip saugomi duomenys?"])]})

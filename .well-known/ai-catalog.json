@@ -1,30 +1,30 @@
 {
   "specVersion": "0.9",
   "host": {
-    "displayName": "askavi",
+    "displayName": "askávi",
     "identifier": "https://askavi.lt"
   },
   "entries": [
     {
       "identifier": "urn:air:askavi.lt:askavi-pristatymas:skill",
-      "displayName": "askavi pristatymas",
+      "displayName": "askávi pristatymas",
       "type": "application/agent-skills+md",
       "url": "https://askavi.lt/.well-known/agent-skills/askavi-pristatymas/SKILL.md",
-      "description": "Kaip paaiškinti žmogui, kas yra askavi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askavi (askavi.lt) does, whether it fits their work, or how to contact it.",
+      "description": "Kaip paaiškinti žmogui, kas yra askávi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askávi (askavi.lt) does, whether it fits their work, or how to contact it.",
       "representativeQueries": [
-        "Ar askavi tinka mano darbui?",
-        "Kaip parašyti askavi?"
+        "Ar askávi tinka mano darbui?",
+        "Kaip parašyti askávi?"
       ]
     },
     {
       "identifier": "urn:air:askavi.lt:tekstas",
-      "displayName": "askavi svetainės tekstas",
+      "displayName": "askávi svetainės tekstas",
       "type": "text/markdown",
       "url": "https://askavi.lt/index.md",
-      "description": "Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą.",
+      "description": "askávi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą.",
       "representativeQueries": [
-        "Kas yra askavi?",
-        "Kas atsako už askavi ir kaip saugomi duomenys?"
+        "Kas yra askávi?",
+        "Kas atsako už askávi ir kaip saugomi duomenys?"
       ]
     }
   ]

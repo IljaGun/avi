@@ -4,9 +4,9 @@
     {
       "name": "askavi-pristatymas",
       "type": "skill-md",
-      "description": "Kaip paaiškinti žmogui, kas yra askavi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askavi (askavi.lt) does, whether it fits their work, or how to contact it.",
+      "description": "Kaip paaiškinti žmogui, kas yra askávi, ar ji tinka jo darbui, ir kaip kartu paruošti laišką. Use when a person asks what askávi (askavi.lt) does, whether it fits their work, or how to contact it.",
       "url": "/.well-known/agent-skills/askavi-pristatymas/SKILL.md",
-      "digest": "sha256:818f3d0c9e5fa0dbf60f72e4f0edd263e9ef0ea626581032d08aab75e7da06a8"
+      "digest": "sha256:000287131544757772712cb4aa4026181bf207f5ca7808070874925e2ffca4f1"
     }
   ]
 }

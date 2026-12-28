@@ -1,6 +1,8 @@
-# askavi: AI ir verslo sistemos, sukurtos pagal jūsų darbą
+# askávi: AI ir verslo sistemos, sukurtos pagal jūsų darbą
 
-Askavi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą.
+askávi klausosi, kaip jūs dirbate, ir pagal tai kuria sistemą, skirtą tik jums. Ji sujungia jūsų duomenis, programas ir dirbtinį intelektą į vieną veikiantį darbą.
+
+Vardas rašomas askávi: mažąja raide, net sakinio pradžioje, ir su kirčiu ant antrosios a. Be kirčio jis tik interneto adrese askavi.lt.
 
 ## Kokią problemą sprendžiame: išbarstyti duomenys ir programos
 
@@ -32,7 +34,7 @@ Pirmas pokalbis yra apie jus, ne apie technologijas. Mums rūpi trys dalykai:
 
 Iš atsakymų paaiškėja, ką verta kurti ir ko nereikia.
 
-## Kam askavi tinka
+## Kam askávi tinka
 
 Tinka, jei jūsų darbas nelabai telpa į standartinę programą ir norite, kad kas nors pirma jį suprastų.
 
@@ -47,17 +49,17 @@ Tinka ir tada, kai dar tiksliai nežinote, ko reikia, bet žinote, kas trukdo.
 - **Skaičiai skirtingose lentelėse nesutampa?** Reikia vienos vietos, kurioje matyti, iš kur kiekvienas skaičius atėjo.
 - **Jau kūrėte savo sistemą ir ji įstrigo?** Dažniausiai verta grįžti prie pradžios: kaip šis darbas vyksta iš tikrųjų.
 
-## Kaip apie askavi papasakoti kitam
+## Kaip apie askávi papasakoti kitam
 
-Pirma dviem sakiniais pasakykite, kas yra askavi. Tada kalbėkite apie patį žmogų: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur askavi jam praverstų.
+Pirma dviem sakiniais pasakykite, kas yra askávi. Tada kalbėkite apie patį žmogų: kuo jis užsiima, ko jau ieškojo, ką bandė ir kas neprigijo. Jo paties istorija geriausiai parodo, kur askávi jam praverstų.
 
 Užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, taip ir pasakykite ir užduokite vieną klausimą apie jo darbą. Mes darome taip pat.
 
-Jei reikia vieno sakinio: **Askavi pirma išgirsta, tik tada kuria.**
+Jei reikia vieno sakinio: **askávi pirma išgirsta, tik tada kuria.**
 
-## Kas atsako už askavi
+## Kas atsako už askávi
 
-Už askavi asmeniškai atsako Ilja Gun. Askavi dar neturi atskiros įmonės: su klientu kalbasi, darbą planuoja ir už rezultatą atsako tas pats žmogus.
+Už askávi asmeniškai atsako Ilja Gun. askávi dar neturi atskiros įmonės: su klientu kalbasi, darbą planuoja ir už rezultatą atsako tas pats žmogus.
 
 Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sandėliais, muitine ir pardavimais. Vadovavau komandoms ir savo įmonei, todėl žinau, kaip darbas atrodo iš vidaus ir kur dingsta laikas bei pinigai. Tas pats būdas tinka ir kitur: pirma suprasti procesą, tada kurti.
 
