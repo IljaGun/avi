@@ -51,6 +51,13 @@ Dvi tarifų skaičiuoklės: viena krovinių gabenimui vidaus vandenimis, kita kr
 
 Abi skaičiuoklės skirtos konkrečioms įmonėms, todėl viešai jų nerodome. Tą patį principą galima pritaikyti ir kitos įmonės darbui.
 
+Esame padarę ir mažesnių darbų:
+
+- **Automobilių nuomos svetainė.** Klientas mato automobilius, kainas ir sąlygas, pasirenka datas bei vietą ir išsiunčia užsakymą. Svetainė veikia lietuvių ir anglų kalbomis.
+- **Sporto klubo rezervacijos.** Klientas pasirenka laisvą treniruoklio laiką ir iškart sumoka internetu. Rezervacija patvirtinama tik gavus apmokėjimą, o neapmokėtas laikas laikomas 20 minučių.
+
+Dizainas ir kiti vizualiniai sprendimai įeina į kiekvieną darbą, atskirai jų užsakyti nereikia.
+
 ## Kam askávi tinka
 
 Tinka, jei jūsų darbas nelabai telpa į standartinę programą ir norite, kad kas nors pirma jį suprastų.
