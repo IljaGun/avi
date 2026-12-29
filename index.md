@@ -85,13 +85,13 @@ Jei reikia vieno sakinio: **askávi pirma išgirsta, tik tada kuria.**
 
 ## Kas atsako už askávi
 
-Už askávi asmeniškai atsako Ilja Gun. askávi dar neturi atskiros įmonės: su klientu kalbasi, darbą planuoja ir už rezultatą atsako tas pats žmogus.
+Už askávi darbą ir rezultatą atsako Ilja Gun. Kas pasirašo sutartį, su visais rekvizitais nurodome pasiūlyme, dar prieš pradėdami.
 
 Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sandėliais, muitine ir pardavimais. Vadovavau komandoms ir savo įmonei, todėl žinau, kaip darbas atrodo iš vidaus ir kur dingsta laikas bei pinigai. Tas pats būdas tinka ir kitur: pirma suprasti procesą, tada kurti.
 
 ### Patirtis ir išsilavinimas
 
-- **2025 – dabar.** Savarankiškai kuriu AI įrankius logistikai. Vienas jų skaičiuoja terminalo tarifus pagal tikrą darbo eigą: etapus, techniką, žmones ir sandėliavimą.
+- **2025 – dabar.** Kuriu AI įrankius logistikai. Vienas jų skaičiuoja terminalo tarifus pagal tikrą darbo eigą: etapus, techniką, žmones ir sandėliavimą.
 - **2023–2026.** AB Vidaus vandens kelių direkcija, pardavimų vadovas. Su komanda nuo nulio sukūrėme krovinių logistikos vidaus vandenimis paslaugą su terminalais Kaune ir Jurbarke. Vadovavau 10 žmonių.
 - **2016–2022.** UAB „Hellmann Worldwide Logistics“, skyriaus vadovas.
 - **2004–2013.** UAB „Globetransa“, direktorius ir vienas iš savininkų: 15 vilkikų, 20 žmonių.
@@ -101,19 +101,30 @@ Nesu programuotojas. Aš išsiaiškinu procesą, nustatau taisykles ir tikrinu r
 
 Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/ilja-gun-linked/).
 
-## Kas prižiūri sistemą vėliau
+## Kas bus po paleidimo
 
-Baigus darbą, prieigos, paskyros ir sistemos aprašymas pagal susitarimą pereina jums. Išsamiai parodome, kaip viskuo naudotis. Todėl darbą gali perimti ir kitas specialistas. Jei norite, sutariame dėl mėnesinės priežiūros.
+**Pirmos 30 dienų.** Jei sistema veikia ne taip, kaip sutarėme raštu, klaidas taisome nemokamai.
 
-## Kaip saugau jūsų duomenis
+**Priežiūra nuo 150 € per mėnesį.** Tiksli kaina priklauso nuo sistemos apimties. Į priežiūrą įeina:
+
+- sistemos veikimo stebėsena;
+- atsarginės kopijos;
+- pritaikymas, kai pasikeičia AI ar kitų prijungtų programų sąsajos;
+- patikrinimas kartą per mėnesį.
+
+**Jei kas nors sugenda.** Su priežiūros sutartimi į pranešimą sureaguojame per 4 darbo valandas darbo dienomis. Ypatingais atvejais padedame ir išeiginėmis.
+
+**Priežiūra neprivaloma.** Baigus darbą, prieigos, paskyros ir sistemos aprašymas pagal susitarimą pereina jums. Išsamiai parodome, kaip viskuo naudotis. Todėl darbą gali perimti ir kitas specialistas.
+
+## Kaip saugome jūsų duomenis
 
 1. Pirmam pokalbiui jautrių duomenų nereikia. Užtenka papasakoti, kaip dirbate.
-2. Prieš pamatydamas jūsų duomenis pasirašau konfidencialumo susitarimą.
-3. Prieš pradėdami raštu sutariame, kokius duomenis matau, kur jie laikomi ir kokie AI bei kiti tiekėjai juos apdoroja.
-4. Duomenų neparduodu ir be jūsų sutikimo niekam neperduodu.
-5. Baigę darbą duomenis grąžinu arba ištrinu ir tai patvirtinu raštu.
-6. Jei jūsų duomenims kas nors nutiktų, pranešu nedelsdamas.
-7. Jūsų laišką naudoju tik jums atsakyti. Rinkodaros laiškų nesiunčiu. Jei dirbti nepradedame, laišką ištrinu per 6 mėnesius arba anksčiau, jei paprašote.
+2. Prieš pamatydami jūsų duomenis pasirašome konfidencialumo susitarimą.
+3. Prieš pradėdami raštu sutariame, kokius duomenis matome, kur jie laikomi ir kokie AI bei kiti tiekėjai juos apdoroja.
+4. Duomenų neparduodame ir be jūsų sutikimo niekam neperduodame.
+5. Baigę darbą duomenis grąžiname arba ištriname ir tai patvirtiname raštu.
+6. Jei jūsų duomenims kas nors nutiktų, pranešame nedelsdami.
+7. Jūsų laišką naudojame tik jums atsakyti. Rinkodaros laiškų nesiunčiame. Jei dirbti nepradedame, laišką ištriname per 6 mėnesius arba anksčiau, jei paprašote.
 
 Šioje svetainėje nėra formų ir ji nenaudoja slapukų.
 
