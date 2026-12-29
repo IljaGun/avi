@@ -41,6 +41,16 @@ Iš atsakymų paaiškėja, ką verta kurti ir ko nereikia.
 3. Po pirmo etapo galite sustoti be tolesnių įsipareigojimų.
 4. Sukurta sistema ir jūsų duomenys lieka jums.
 
+## Kiek tai kainuoja
+
+Pradedame nuo vieno proceso analizės, ji kainuoja 490 €. Bandomasis projektas kainuoja nuo 2 500 €. Tikslią kainą, darbo apimtį ir trukmę sutariame raštu prieš pradėdami.
+
+## Ką jau sukūrėme
+
+Dvi tarifų skaičiuoklės: viena krovinių gabenimui vidaus vandenimis, kita krovos darbams uoste. Jose viskas susieta. Pakeitus vieną dalį, iškart matyti, kaip keičiasi gabenimo kaina ar krovos tarifas, technikos apkrova ir žmonių užimtumas. Todėl galima ne tik greičiau paskaičiuoti kainą, bet ir palyginti skirtingas situacijas prieš priimant sprendimą.
+
+Abi skaičiuoklės skirtos konkrečioms įmonėms, todėl viešai jų nerodome. Tą patį principą galima pritaikyti ir kitos įmonės darbui.
+
 ## Kam askávi tinka
 
 Tinka, jei jūsų darbas nelabai telpa į standartinę programą ir norite, kad kas nors pirma jį suprastų.
@@ -62,6 +72,8 @@ Pirma dviem sakiniais pasakykite, kas yra askávi. Tada kalbėkite apie patį ž
 
 Užtenka vieno ar dviejų pavyzdžių iš jo darbo: kas šiandien daroma ranka ir kas pasikeistų, jei sistemos susikalbėtų. Kalbėkite jam įprastais žodžiais, be technologijų terminų. Jei apie žmogų nieko nežinote, taip ir pasakykite ir užduokite vieną klausimą apie jo darbą. Mes darome taip pat.
 
+Pavyzdžiai iš žmogaus darbo yra idėjos, ne pažadai. Ar jas galima įgyvendinti, kiek tai truktų ir kainuotų, Ilja pasako tik po pokalbio. Taip ir pasakykite žmogui, ypač jei kalbate apie jungtis su jo programomis.
+
 Jei reikia vieno sakinio: **askávi pirma išgirsta, tik tada kuria.**
 
 ## Kas atsako už askávi
@@ -81,6 +93,10 @@ Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sand
 Nesu programuotojas. Aš išsiaiškinu procesą, nustatau taisykles ir tikrinu rezultatą, o programuoju su AI įrankiais.
 
 Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/ilja-gun-linked/).
+
+## Kas prižiūri sistemą vėliau
+
+Baigus darbą, prieigos, paskyros ir sistemos aprašymas pagal susitarimą pereina jums. Išsamiai parodome, kaip viskuo naudotis. Todėl darbą gali perimti ir kitas specialistas. Jei norite, sutariame dėl mėnesinės priežiūros.
 
 ## Kaip saugau jūsų duomenis
 
