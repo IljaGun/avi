@@ -97,7 +97,7 @@ Daugiau nei 20 metų dirbu logistikoje: uoste, su konteineriais, vilkikais, sand
 - **2004–2013.** UAB „Globetransa“, direktorius ir vienas iš savininkų: 15 vilkikų, 20 žmonių.
 - **Išsilavinimas.** Transporto inžinerijos magistras, jūrų uostų valdymas, Klaipėdos universitetas.
 
-Nesu programuotojas. Aš išsiaiškinu procesą, nustatau taisykles ir tikrinu rezultatą, o programuoju su AI įrankiais.
+Pirma išsiaiškiname procesą ir taisykles, tada programuojame su AI įrankiais ir tikriname rezultatą.
 
 Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/ilja-gun-linked/).
 
@@ -112,7 +112,7 @@ Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/i
 - pritaikymas, kai pasikeičia AI ar kitų prijungtų programų sąsajos;
 - patikrinimas kartą per mėnesį.
 
-**Jei kas nors sugenda.** Su priežiūros sutartimi į pranešimą sureaguojame per 4 darbo valandas darbo dienomis. Ypatingais atvejais padedame ir išeiginėmis.
+**Jei kas nors sugenda.** Per pirmas 30 dienų ir vėliau su priežiūros sutartimi į pranešimą sureaguojame per 4 darbo valandas darbo dienomis. Ypatingais atvejais padedame ir išeiginėmis: ši pagalba apmokama atskirai, o reakcijos laiko jai negarantuojame.
 
 **Priežiūra neprivaloma.** Baigus darbą, prieigos, paskyros ir sistemos aprašymas pagal susitarimą pereina jums. Išsamiai parodome, kaip viskuo naudotis. Todėl darbą gali perimti ir kitas specialistas.
 
