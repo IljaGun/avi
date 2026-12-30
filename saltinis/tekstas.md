@@ -43,7 +43,7 @@ Iš atsakymų paaiškėja, ką verta kurti ir ko nereikia.
 
 ## Kiek tai kainuoja
 
-Pradedame nuo vieno proceso analizės, ji kainuoja 490 €. Bandomasis projektas kainuoja nuo 2 500 €. Tikslią kainą, darbo apimtį ir trukmę sutariame raštu prieš pradėdami.
+Pradedame nuo vieno proceso analizės, ji kainuoja 490 € plius PVM. Bandomasis projektas kainuoja nuo 2 500 € plius PVM. Tikslią kainą, darbo apimtį ir trukmę sutariame raštu prieš pradėdami.
 
 ## Ką jau sukūrėme
 
@@ -105,7 +105,7 @@ Visą darbo istoriją galite patikrinti [LinkedIn](https://www.linkedin.com/in/i
 
 **Pirmos 30 dienų.** Jei sistema veikia ne taip, kaip sutarėme raštu, klaidas taisome nemokamai.
 
-**Priežiūra nuo 150 € per mėnesį.** Tiksli kaina priklauso nuo sistemos apimties. Į priežiūrą įeina:
+**Priežiūra nuo 150 € plius PVM per mėnesį.** Tiksli kaina priklauso nuo sistemos apimties. Į priežiūrą įeina:
 
 - sistemos veikimo stebėsena;
 - atsarginės kopijos;
